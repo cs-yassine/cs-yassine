@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/yassine-khefifi">LinkedIn</a> •
-  <a href="mailto:yassine.khefifi@sesame.com.tn">Email</a>
+  <a href="mailto:yassinekhefifi@outlook.com">Email</a>
 </p>
 
 ---
@@ -12,18 +12,16 @@
 
 I build **LLM systems that are measured, not vibes-checked.**
 
-Software engineer specialised in applied AI — retrieval design, evaluation, and the reliability
-engineering that keeps LLM systems working in production. I care less about what a model *can* do in a
-demo and more about what it does *correctly, repeatably, and honestly* when real users depend on it.
+AI engineer focused on retrieval design, evaluation, and the reliability engineering that keeps LLM systems working in production. I care less about what a model *can* do in a demo and more about what it does *correctly, repeatably, and honestly* when real users depend on it.
 
-🎓 Engineering degree in Software Engineering (SESAME, Tunisia) · 🌍 Based in Tunis · Open to relocation
+🎓 Engineering diploma in Software Engineering (SESAME University, Master's equivalent) · 🌍 Based in Tunis · Open to relocation
 
 ---
 
 ## 🔭 What I've Been Building
 
 ### **Lore** — AI knowledge-retention platform · *Neuraluna AI (Seattle, remote)*
-> End-of-studies project · closed source
+> End-of-studies project · closed source · built with mentorship from Dinesh Chahlia, founder and CEO of Neuraluna AI, formerly Head of Engineering for TPU & Infrastructure at Google and Group Engineering Manager at Microsoft
 
 AI-led interviews turn senior experts' undocumented reasoning into a **Neo4j knowledge graph**.
 Colleagues then query an expert "clone" that answers with **inline citations, a confidence state, and
@@ -31,12 +29,14 @@ honest refusals** — and surfaces both sides when stored knowledge contradicts 
 
 **Measured across a frozen 22-question benchmark, over seven logged iterations:**
 
-| Metric | Baseline | Final |
+| Metric | Baseline | Best run |
 |---|---|---|
 | Answer correctness *(LLM-as-judge)* | 0.28 | **0.88** |
 | Retrieval hit@5 | 0.19 | **0.56** |
 | Correct-refusal rate | 0.67 | **1.00** |
 | **Hallucinated answers** *(false-answer rate)* | 0.17 | **0.00** |
+
+Known limitation: retrieval hit@5 plateaued at 0.56. Next step: [what you would try next].
 
 What made it work: three-stage hybrid retrieval inside Neo4j (vector + full-text + graph expansion
 across `CAUSES` / `REQUIRES` / `CONTRADICTS`), an **LLM relevance gate** adopted after measuring that
@@ -46,7 +46,7 @@ server** exposing the query pipeline as tools.
 
 `Python` `FastAPI` `Neo4j` `PostgreSQL` `Redis` `sentence-transformers` `React 19` `MCP` `Terraform` `Cloud Run`
 
-<!-- Add PaperTrail here once the repo is public:
+<!-- Uncomment once the repo is public and the CI eval gate is live:
 ### **PaperTrail** — Contradiction-aware GraphRAG research agent
 Open-source agent over arXiv AI papers. Atomic claims (not chunks) in Neo4j with SUPPORTS/CONTRADICTS
 edges, hybrid retrieval with rank fusion, a bounded LangGraph agent with self-critique and a token
@@ -66,30 +66,30 @@ fine-tuning (Hugging Face) · LangChain · LangGraph · MCP
 analysis · baseline-first protocol · provider abstraction & failover · token budgeting ·
 retry/backoff · degraded modes
 
-**ML & Deep Learning** — PyTorch · TensorFlow · Keras · CNNs (ResNet) · ensemble methods ·
-ONNX · DJL · NumPy · Pandas
+**ML & Deep Learning** — PyTorch · TensorFlow · Keras · CNNs (ResNet) · ensemble methods · NumPy · Pandas
 
-**Backend** — Java · Spring Boot · Spring AI · LangChain4j · Python · FastAPI · Django ·
-Node.js · microservices · REST · Kafka · RabbitMQ · JUnit
+**Backend** — Python · FastAPI · Django · Java · Spring Boot · microservices · REST · Redis
 
-**Frontend** — React 19 · Angular · Next.js · TypeScript · Vite · Tailwind
+**Frontend** — React 19 · TypeScript
 
-**Data** — Neo4j (Cypher) · PostgreSQL · MongoDB · MySQL · Redis · ChromaDB
+**Data** — Neo4j (Cypher) · PostgreSQL · MongoDB · Redis · ChromaDB
 
-**Cloud & DevOps** — Docker · Kubernetes · Terraform · GitHub Actions · Google Cloud Run · AWS ·
-Keycloak · Kong · OAuth/OIDC
+**Cloud & DevOps** — Docker · Terraform · GitHub Actions · Google Cloud Run · AWS · Keycloak · Kong · OAuth/OIDC
+
+**Familiar with (course-level, not production)** — Kafka · Kubernetes · AWS Bedrock · Microsoft Foundry · ONNX · DJL
 
 ---
 
 ## 📜 Certifications
 
-**AWS Academy Graduate — Cloud Foundations** · **IT Specialist: Java** · **IT Specialist: Software Development**
+**AWS Cloud Foundations** · **IT Specialist: Java** · **IT Specialist: Software Development**
 
 ---
 
 ## 📫 Get In Touch
 
-📧 **yassine.khefifi@sesame.com.tn** · 💼 **[linkedin.com/in/yassine-khefifi](https://linkedin.com/in/yassine-khefifi)**
+📧 **yassinekhefifi@outlook.com** · 💼 **[linkedin.com/in/yassine-khefifi](https://linkedin.com/in/yassine-khefifi)**
 
-Currently open to **AI Engineer / ML Engineer** roles — remote, or relocating to Europe or Canada.
-Arabic (native) · French (fluent) · English (fluent)
+Open to **AI Engineer, LLM Engineer, Full-Stack AI Engineer, Agentic AI Engineer and Applied AI roles** — remote (international), Tunisia, or relocation (Europe, US, Canada, UAE) · available now.
+
+Arabic (native) · French (full professional) · English (full professional)
