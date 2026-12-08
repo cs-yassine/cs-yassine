@@ -36,7 +36,7 @@ honest refusals** — and surfaces both sides when stored knowledge contradicts 
 | Correct-refusal rate | 0.67 | **1.00** |
 | **Hallucinated answers** *(false-answer rate)* | 0.17 | **0.00** |
 
-Known limitation: retrieval hit@5 plateaued at 0.56. Next step: [what you would try next].
+Known limitation: retrieval hit@5 plateaued at 0.56.
 
 What made it work: three-stage hybrid retrieval inside Neo4j (vector + full-text + graph expansion
 across `CAUSES` / `REQUIRES` / `CONTRADICTS`), an **LLM relevance gate** adopted after measuring that
@@ -76,7 +76,7 @@ retry/backoff · degraded modes
 
 **Cloud & DevOps** — Docker · Terraform · GitHub Actions · Google Cloud Run · AWS · Keycloak · Kong · OAuth/OIDC
 
-**Familiar with (course-level, not production)** — Kafka · Kubernetes · AWS Bedrock · Microsoft Foundry · ONNX · DJL
+**Familiar with** — Kafka · Kubernetes · AWS Bedrock · Microsoft Foundry · ONNX · DJL
 
 ---
 
